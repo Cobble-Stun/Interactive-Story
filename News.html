@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Story</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com" rel="stylesheet">
+
+    <style>
+        body {
+            font-family: 'Lexend', sans-serif;
+            font-size: 18px;
+            color: white;
+        }
+        h1 {
+            text-align: center;
+            color: white;
+        }
+         a:link {
+            color: #cc0000;
+        }
+
+        /* Visited link */
+        a:visited {
+            color: #b6b6b6;
+        }
+
+        /* Mouse over link */
+        a:hover {
+            color: #ff0000;
+        }
+
+        /* Selected/clicked link */
+        a:active {
+            color: #ffffff;
+        }
+    </style>
+    <script>
+        localStorage.setItem('hasSeenPage', 'true');
+    </script>
+</head>
+<body style="background-color: rgb(0, 0, 0);">
+    <h1>News</h1>
+    <p style="text-indent: 40px;">
+        Multiple articles appear in chronological order, the most recent of which appears from a couple years ago. The dates seem to taper off in frequency just as it reaches that date.
+        You gather that a number of years ago, there was immense dissatisfaction with the way the US was run, leading to a coup. Whoever was in charge now, they only seemed to have one particular goal in mind:
+        to create a society without suffering. 
+    </p>
+    <div style="text-align: center;">
+        <h3><a href = "Room.html">Stop checking the news</a></h3>
+    </div>
+</body>
+</html>
